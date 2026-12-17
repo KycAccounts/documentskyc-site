@@ -49,8 +49,9 @@ DEFAULT_CONFIG = {
     "limits": {"title_max": 60, "meta_min": 120, "meta_max": 155,
                "near_dup_token_diff": 2, "min_inbound_links_per_product": 3,
                "min_about_words": 60},
-    "brands": ["Binance", "Coinbase", "Kraken", "Bybit", "OKX", "KuCoin",
-               "PayPal", "Stripe", "Wise", "Payoneer", "Chase", "Barclays",
+    # brand exception (owner order 17 Dec 2026): top-50 exchange names allowed
+    # on this site as link-verification products; other brands stay banned.
+    "brands": ["PayPal", "Stripe", "Wise", "Payoneer", "Chase", "Barclays",
                "Revolut", "Mercury"],
     "forbidden_claims": ["5-star", "testimonial", "customer review",
                          "guarantee", "refund", "money back"],
